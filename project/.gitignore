@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.coverage
+
+# Virtual env (lives one level up, but ignore here too just in case)
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+*.env.local
+
+# App
+instance/
+*.sqlite
+*.db
+chroma_db/
+
+# Delta / data (large, generated)
+data/delta/
+*.parquet
+
+# Logs
+*.log
+logs/

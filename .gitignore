@@ -1,0 +1,56 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.pyre/
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+ENV/
+
+# --- Environment / secrets ---
+.env
+.env.local
+.env.*.local
+*.env
+
+# --- App-local data (not for git) ---
+project/shop_analytics.db
+*.sqlite
+*.sqlite3
+*.db
+project/chroma_db/
+
+# --- Generated analytics data (huge, regenerate locally) ---
+project/data/parquet/
+project/data/delta/
+*.parquet
+
+# --- Logs ---
+*.log
+logs/
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Build / packaging ---
+build/
+dist/
+*.egg-info/
+.eggs/

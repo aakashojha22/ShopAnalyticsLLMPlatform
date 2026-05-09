@@ -1,0 +1,5 @@
+user_id,email,role,full_name
+U001,admin@example.com,admin,Admin User
+U002,alice@acme.com,business_user,Alice Sharma
+U003,bob@globex.com,business_user,Bob Iyer
+U004,carol@multi.com,business_user,Carol Mehta
